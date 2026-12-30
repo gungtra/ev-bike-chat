@@ -1,0 +1,42 @@
+{
+  "name": "ev-bike-chat",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "An Angular chat that finds an electric motorcycle through an MCP tool, on the visitor's own AI account.",
+  "type": "module",
+  "scripts": {
+    "start": "ng build && node server/main.ts",
+    "dev:tools": "node --watch server/main.ts",
+    "dev": "ng serve --proxy-config proxy.conf.json",
+    "build": "ng build",
+    "typecheck": "tsc -p tsconfig.server.json",
+    "test": "npm run typecheck && npm run build && npm run test:server && npm run test:page",
+    "test:server": "node --test server/*.test.ts",
+    "test:page": "ng test --watch=false"
+  },
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@tensorpass/aiconnect": "0.1.30",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.0",
+    "@types/node": "^22.0.0",
+    "jsdom": "^31.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  }
+}

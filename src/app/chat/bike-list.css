@@ -1,0 +1,14 @@
+.summary { font-weight: 600; margin-bottom: 0.5rem; }
+:host > ul > li { padding: 1rem 0; border-top: 1px solid var(--line); }
+h3 { font-size: 1.125rem; }
+h3 a { display: inline-block; padding: 0.625rem 0; }
+/* With very large text the distance moves under the bar, so the bar and its label keep their room. */
+.range { display: flex; flex-wrap: wrap; column-gap: 0.75rem; font-variant-numeric: tabular-nums; }
+.range > span { flex: 0 0 7.5rem; }
+.track { position: relative; flex: 1 1 9rem; height: 1rem; margin: 0.25rem 0; background: var(--road); }
+.bar { height: 100%; background: var(--paint); border: 1px solid var(--road); }
+.wanted { position: absolute; top: -5px; bottom: -5px; width: 3px; background: var(--text); outline: 1px solid var(--surface); }
+.asked .track { margin-bottom: 1.75rem; }
+/* Shifted back by its own share, so the label stays under the bar at both ends. */
+.label { position: absolute; top: calc(100% + 5px); white-space: nowrap; font-size: 0.875rem; line-height: 1.25; }
+.offers { margin: 0.5rem 0 0.25rem; font-variant-numeric: tabular-nums; }
